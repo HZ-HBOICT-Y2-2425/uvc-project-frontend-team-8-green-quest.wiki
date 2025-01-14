@@ -38,7 +38,7 @@ Our main branch is the branch where we develop our application. We use separate 
 Explain how the pipeline works.
 
 #### 2.3 - The operation of the pipeline is made, clear by means of a UML sequence diagram.
-<img width="850" alt="Screenshot 2024-12-04 at 10 49 12" src="https://github.com/user-attachments/assets/a0f9dc47-3426-4518-93eb-0f0d0160ea18">
+<img width="1048" alt="Screenshot 2024-12-05 at 14 31 11 1" src="https://github.com/user-attachments/assets/d5e148a6-494d-4b5f-a2bd-4533202e9416" />
 
 ## Learning outcome 4
 
