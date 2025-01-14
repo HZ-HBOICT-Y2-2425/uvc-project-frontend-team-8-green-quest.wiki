@@ -11,7 +11,12 @@
 <img width="1594" alt="Screenshot 2024-12-04 at 10 16 04" src="https://github.com/user-attachments/assets/9745f9b9-d01e-4ab2-9de2-fddaf69cdaf3">
 
 #### 2.2 - The branching model supports multiple feature development.
-<img width="452" alt="Screenshot 2024-12-04 at 10 19 50" src="https://github.com/user-attachments/assets/3b47920a-e7d7-46eb-ba7e-d7d7b0b4d5d6">
+1. Main Branch: This is the primary development branch where ongoing work is integrated.
+2. Feature Branches: For each new feature, a separate branch is created from the main branch. If multiple team members are working on a feature, they create sub-branches from the feature branch (e.g., MAIN -> FEATURE-BRANCH -> FEATURE_TASK).
+3. Releases Branch: This branch contains the latest stable releases of the software. At the end of each sprint, the main branch is merged into the release branch.
+4. Hotfixes Branch: If changes are needed in a release, a hotfix branch is created, merged back into the release branch.
+
+![image](https://github.com/user-attachments/assets/c505e662-2d4a-462c-ab24-05c090dc4b5c)
 
 #### 2.3 - The branching model supports multiple releases.
 Our main branch is the branch where we develop our application. We use separate branches and we push them to the main branch to develop features. If multiple team members are collaborating on the same feature, each handling different tasks, they create a branch from main and they create their own branch from the feature branch. (MAIN->FEATURE-BRANCH->FEATURE_TASK).  Then we have a “releases” branch which contains the latest release. We will merge the main (development branch) with the releases branch at the end of each sprint. Finally, if we have to change something in the releases we will have another branch called hotfixes which we will use to merge with the release branch. 
