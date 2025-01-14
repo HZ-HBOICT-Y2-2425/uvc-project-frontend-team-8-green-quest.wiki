@@ -62,8 +62,85 @@ For this part we can say that we have a branch for the release and whenever we h
 
 [Release](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-8-green-quest/releases/tag/v1.0.0)
 
-#### 2.3  - The backlog contains all the items with the mathematics equation.
+#### 2.3  - This is a table containing all of the user stories that have been completed throughout this project:
 
+Sprint | ID | User Story
+-- | -- | --
+1 | 1 | As a user, I want the garden component to load with my saved data.
+1 | 2 | As a user, I want my garden layout to display correctly on different screen sizes.
+1 | 3 | As a user, I want the app to fetch 3 challenges daily.
+1 | 4 | As a user, I want challenges to refresh automatically every 24 hours.
+1 | 5 | As a user, I want the challenge card to show the coin value clearly.
+1 | 6 | As a user, I want challenges sorted by difficulty level in the UI.
+1 | 7 | As a user, I want a modal to display detailed information about a challenge.
+1 | 8 | As a user, I want the challenge description to be accessible via a button.
+1 | 9 | As a user, I want the system to calculate CO2 savings for each completed challenge.
+1 | 10 | As a user, I want CO2 savings to update in real-time after completing a challenge.
+1 | 11 | As a user, I want real-life examples for CO2 savings to include relatable comparisons.
+1 | 12 | As a user, I want examples of CO2 savings to vary across different categories (e.g., transportation, energy).
+1 | 13 | As a user, I want the information section to include FAQs.
+1 | 14 | As a user, I want the information section to include a guide on how to use the app.
+1 | 15 | As a user, I want the app’s mission and goals clearly explained in the information section.
+1 | 16 | As a user, I want the information section to provide details about how CO2 savings are calculated.
+1 | 17 | As a developer, I want to create a user profile microservice.
+1 | 18 | As a developer, I want to create a challenge management microservice.
+1 | 19 | As a developer, I want to set up the frontend framework using SvelteKit.
+1 | 20 | As a developer, I want to set up the backend framework using NodeJS and Express.
+1 | 21 | As a developer, I want linting rules integrated into the codebase.
+1 | 22 | As a developer, I want a code review process established for all commits.
+1 | 23 | As a project team, we want user feedback from the Design Thinking phase integrated into the requirements.
+1 | 24 | As a project team, we want mockups from the Design Thinking phase reviewed and adapted for the final app.
+1 | 25 | As a user, I want the educational information in challenges to include simple explanations.
+1 | 26 | As a user, I want CO2 savings information to be presented with engaging visuals.
+2 | 27 | As a user, I want a form to create my profile.
+2 | 28 | As a user, I want the app to validate my profile information during creation.
+2 | 29 | As a user, I want a secure way to access my profile.
+2 | 30 | As a user, I want to view all my profile details.
+2 | 31 | As a user, I want the number of completed challenges displayed in my profile header.
+2 | 32 | As a user, I want the number of completed challenges updated dynamically.
+2 | 33 | As a user, I want my garden view to load instantly.
+2 | 34 | As a user, I want consistent visuals for my garden across devices.
+2 | 35 | As a user, I want a shop UI to browse items like trees.
+2 | 36 | As a user, I want the app to show the price of each item in the shop.
+2 | 37 | As a user, I want a confirmation message to include the purchased item's details.
+2 | 38 | As a user, I want a confirmation message to include the updated coin balance.
+2 | 39 | As a user, I want the CO2 savings tracker to update after every challenge completion.
+2 | 40 | As a user, I want the tracker to show my total savings for the day.
+2 | 41 | As a user, I want completed challenges to disappear from my list immediately.
+2 | 42 | As a user, I want a notification confirming the challenge was completed.
+2 | 43 | As a user, I want my coin balance to increase when I complete a challenge.
+2 | 44 | As a user, I want a notification for the coins I earned from completing a challenge.
+2 | 45 | As a user, I want my CO2 savings to be visible on my profile dashboard.
+2 | 46 | As a user, I want the CO2 savings data to be updated in real-time.
+2 | 47 | As a user, I want to compare my CO2 savings with global totals.
+2 | 48 | As a user, I want to see a visual representation of my contribution to global savings.
+2 | 49 | As a user, I want my coin balance displayed prominently on the profile page.
+2 | 50 | As a user, I want the coin balance to update dynamically after transactions.
+3 | 51 | As a user, I want to edit my habits in my profile.
+3 | 52 | As a user, I want the system to recommend challenges based on my habits.
+3 | 53 | As a user, I want items in the shop to unlock after certain CO2 milestones.
+3 | 54 | As a user, I want notifications when new items are unlocked.
+3 | 55 | As a user, I want a leaderboard showing all users ranked by CO2 savings.
+3 | 56 | As a user, I want the leaderboard to update weekly.
+3 | 57 | As a user, I want the leaderboard sorted in descending order by CO2 savings.
+3 | 58 | As a user, I want my position highlighted in the leaderboard.
+3 | 59 | As a user, I want my profile to be created automatically during registration.
+3 | 60 | As a user, I want default profile settings to be applied during registration.
+3 | 61 | As a developer, I want microservices connected through a gateway.
+3 | 62 | As a developer, I want API endpoints routed efficiently via the gateway.
+3 | 63 | As a project team, we want the app to be fully functional within 6 weeks.
+3 | 64 | As a user, I want CO2 savings displayed in a standard decimal format.
+3 | 65 | As a user, I want error pages to display clear messages for common issues.
+3 | 66 | As a user, I want the app’s interface to be visually consistent and intuitive.
+3 | 67 | As a user, I want the app to provide visual feedback for completed actions.
+3 | 68 | As a developer, I want automated tests to validate all core functionalities.
+3 | 69 | As a user, I want to track my daily challenge streaks.
+3 | 70 | As a user, I want notifications reminding me to complete daily challenges.
+3 | 71 | As a user, I want to earn badges for significant milestones.
+3 | 72 | As a user, I want a summary of my achievements displayed on my profile.
+
+
+In this link you can find the same information in the backlog:
 [Link](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/1)
 
 #### 2.4 - The new software is tested locally.
