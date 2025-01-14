@@ -11,10 +11,10 @@
 <img width="1594" alt="Screenshot 2024-12-04 at 10 16 04" src="https://github.com/user-attachments/assets/9745f9b9-d01e-4ab2-9de2-fddaf69cdaf3">
 
 #### 2.2 - The branching model supports multiple feature development.
-1. Main Branch: This is the primary development branch where ongoing work is integrated.
-2. Feature Branches: For each new feature, a separate branch is created from the main branch. If multiple team members are working on a feature, they create sub-branches from the feature branch (e.g., MAIN -> FEATURE-BRANCH -> FEATURE_TASK).
-3. Releases Branch: This branch contains the latest stable releases of the software. At the end of each sprint, the main branch is merged into the release branch.
-4. Hotfixes Branch: If changes are needed in a release, a hotfix branch is created, merged back into the release branch.
+1. **Main Branch**: This is the primary development branch where ongoing work is integrated.
+2. **Feature Branches**: For each new feature, a separate branch is created from the main branch. If multiple team members are working on a feature, they create sub-branches from the feature branch (e.g., MAIN -> FEATURE-BRANCH -> FEATURE_TASK).
+3. **Releases Branch**: This branch contains the latest stable releases of the software. At the end of each sprint, the main branch is merged into the release branch.
+4. **Hotfixes Branch**: If changes are needed in a release, a hotfix branch is created, merged back into the release branch.
 
 ![image](https://github.com/user-attachments/assets/c505e662-2d4a-462c-ab24-05c090dc4b5c)
 
