@@ -147,6 +147,24 @@ In this link you can find the same information in the backlog:
 
 Yes, everything we do is being tested locally.
 
+#### 2.6 - A hotfix release has been realized.
+
+![image](https://github.com/user-attachments/assets/b36a968f-ea15-438f-945a-256e862338e3)
+
+We realised an hotfix because we accidentally put some merging conflicts in the release branch
+
+#### 2.7 - Project documentation is updated for every release (to support onboarding a new developer/tester)
+
+![image](https://github.com/user-attachments/assets/90be9ca7-eef8-48d8-9171-0ccca6c88479)
+
+We have a sprint report for every release. This document summarize everything we did for a new release.
+
+#### 2.8 - The new software is tested with the end user (acceptance test).
+
+![image](https://github.com/user-attachments/assets/d8978cad-a148-4a26-9d83-b6d08e890cd8)
+
+In our sprint report we always include our test with users. This test is always done on the second Wednesday of the sprint with 3 end users.
+
 ## Learning outcome 5
 
 ### Guarantee software quality by enabling quality tools and executing unit tests.
