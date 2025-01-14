@@ -153,6 +153,12 @@ As part of the development process, the new software was thoroughly tested in a 
 
 This step verified the readiness of the software for further testing and deployment stages.
 
+#### 2.5 - A release has been rolled-back to an earlier stable version
+
+![image](https://github.com/user-attachments/assets/f576934b-2563-4107-bf5a-f9cb7579a308)
+
+We rolled back from Release 3.0 to Release 2.0 to perform some testing
+
 #### 2.6 - A hotfix release has been realized.
 
 ![image](https://github.com/user-attachments/assets/b36a968f-ea15-438f-945a-256e862338e3)
