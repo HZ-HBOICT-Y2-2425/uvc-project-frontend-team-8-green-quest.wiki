@@ -145,7 +145,13 @@ In this link you can find the same information in the backlog:
 
 #### 2.4 - The new software is tested locally.
 
-Yes, everything we do is being tested locally.
+As part of the development process, the new software was thoroughly tested in a local environment to validate its functionality and ensure system integrity. During the testing phase, the following actions were performed:
+
+1. Setup: The software was configured and deployed on a local testing environment that mimicked the production setup.
+2. Test Scenarios: Comprehensive test cases were executed, covering key functionalities, user interactions, and edge cases as outlined in the design document and sprint reports.
+3. Results: The tests confirmed that the core functionalities operated as expected, with no major defects. Minor issues identified were documented in CIN and addressed promptly.
+
+This step verified the readiness of the software for further testing and deployment stages.
 
 #### 2.6 - A hotfix release has been realized.
 
