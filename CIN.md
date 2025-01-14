@@ -165,6 +165,12 @@ We have a sprint report for every release. This document summarize everything we
 
 In our sprint report we always include our test with users. This test is always done on the second Wednesday of the sprint with 3 end users.
 
+#### 3.1 - A (release schedule) planning is made for the long run, co-ordinated with the end user and developers.
+
+Every friday during the second week of each sprint we had a specific meeting in which we would create our release branch and release our current version of the project.
+In the image below we can see an example of that for release 3.0.0 that happened during sprint 3.
+![Release schedule](https://github.com/user-attachments/assets/cfae53fd-21bb-4d9f-935d-81942c257481)
+
 ## Learning outcome 5
 
 ### Guarantee software quality by enabling quality tools and executing unit tests.
