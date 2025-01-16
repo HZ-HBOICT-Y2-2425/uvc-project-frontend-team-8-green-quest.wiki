@@ -212,10 +212,19 @@ In the image below we can see an example of that for release 3.0.0 that happened
 
 #### 1.1 - Unit tests are executed locally inside the IDE.
 
-As of now only backend unit tests are working. 
+![image](https://github.com/user-attachments/assets/9b6a707b-9589-4501-aa54-236a57fc2937)
+
+This screenshot demonstrates that unit tests are executed locally within the IDE (Visual Studio Code). The terminal output shows that the tests for various services have been successfully run, with all 19 tests passing. This confirms that the testing process is integrated into the local development environment, allowing for quick and efficient testing of the code before deployment.
 
 #### 2.1 - Unit tests are automatically executed inside the development pipeline.
-Yes, we have them in the pipeline. 
+
+![2 2 2](https://github.com/user-attachments/assets/dd474e72-6a36-4268-9735-43c8318f2185)
+![2 2 1](https://github.com/user-attachments/assets/fe6c9972-b5a6-44c5-b8fe-8dbd5d7888d9)
+
+The main.yml file shows the steps where the unit tests are triggered after the Docker services are started. The various services (such as microservice, apigateway, challenges-api, and shop-api) are automatically tested using docker-compose exec commands, indicating that the tests are automatically executed as part of the pipeline. This setup ensures that unit tests are executed whenever there is a new push to the release branch, as part of the CI/CD pipeline.
 
 #### 2.2 - A linter is added to the pipeline and adjusted .
-Yes, this is also added to the pipeline. 
+
+![2 2 1](https://github.com/user-attachments/assets/fe6c9972-b5a6-44c5-b8fe-8dbd5d7888d9)
+
+The pipeline includes a dedicated step to run a linter, as shown in the main.yml file. The step, named "Run Linter," executes the command npm run lint, ensuring that code quality is maintained by automatically checking for linting issues before any deployment. This integration of the linter into the pipeline not only guarantees consistent code formatting but also provides an automated way to catch potential coding errors early in the development process.
