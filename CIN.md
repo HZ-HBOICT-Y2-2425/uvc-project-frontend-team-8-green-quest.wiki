@@ -97,7 +97,18 @@ Our pipeline is configured to notify developers immediately when a build fails. 
 * Step 10: Tear down services
 
 #### 2.3 - The operation of the pipeline is made, clear by means of a UML sequence diagram.
+The UML sequence diagram illustrates the key steps in our CI/CD pipeline:
+1. **Trigger**: The pipeline starts when a developer pushes code to the `release`branch.
+2. **Code Checkout**: The pipeline retrieves the latest code from the repository using the `actions/checkout@v3` step.
+3. **Set Up Environment**: A Node.js environment (version 16) is set up for the build process.
+4. **Install Dependencies**: All required packages are installed using `npm install`.
+5. **Run Linter**: The pipeline checks code quality using `npm run lint`. If the linter fails, the developer is notified of the issues.
+6. **Build Application**: The application is built using `npm run build`.
+7. **Run Tests**: Tests are executed to ensure application functionality. If tests fail, the developer is informed.
+8. **Deployment**: If all steps pass successfully, the application is deployed to production
+The diagram highlights how failures are reported back to developers at each stage, ensuring immediate feedback and maintaining the quality of the software.
 <img width="1048" alt="Screenshot 2024-12-05 at 14 31 11 1" src="https://github.com/user-attachments/assets/d5e148a6-494d-4b5f-a2bd-4533202e9416" />
+
 
 #### 2.4 - (containerization is applied) the software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker
 We use Docker to deploy our code. All the code is packaged and tested during the pipeline. All the required dependencies are added. You can see this from the photo of the pipeline added in the section 2.2
