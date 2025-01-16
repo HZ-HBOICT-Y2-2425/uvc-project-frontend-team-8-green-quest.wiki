@@ -46,6 +46,9 @@ Explain how the pipeline works.
 #### 2.3 - The operation of the pipeline is made, clear by means of a UML sequence diagram.
 <img width="1048" alt="Screenshot 2024-12-05 at 14 31 11 1" src="https://github.com/user-attachments/assets/d5e148a6-494d-4b5f-a2bd-4533202e9416" />
 
+#### 2.4 - (containerization is applied) the software code is packaged, tested, and deployed with all the required dependencies e.g. using Docker
+We use Docker to deploy our code. All the code is packaged and tested during the pipeline. All the required dependencies are added. You can see this from the photo of the pipeline added in the section 2.2
+
 #### 3.1 - Environmental parameters are managed separately.
 
 ![3 1 env](https://github.com/user-attachments/assets/ac635aa2-475b-4629-b0cc-55f921f6f9c0)
@@ -186,7 +189,7 @@ We realised an hotfix because we accidentally put some merging conflicts in the 
 
 #### 2.7 - Project documentation is updated for every release (to support onboarding a new developer/tester)
 
-![image](https://github.com/user-attachments/assets/90be9ca7-eef8-48d8-9171-0ccca6c88479)
+![image](https://github.com/user-attachments/assets/ac5f5cb6-f734-4f55-a384-2d154daabeb5)
 
 We have a sprint report for every release. This document summarize everything we did for a new release.
 
