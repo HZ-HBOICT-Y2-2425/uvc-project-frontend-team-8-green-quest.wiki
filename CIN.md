@@ -21,12 +21,6 @@
 #### 2.3 - The branching model supports multiple releases.
 Our main branch is the branch where we develop our application. We use separate branches and we push them to the main branch to develop features. If multiple team members are collaborating on the same feature, each handling different tasks, they create a branch from main and they create their own branch from the feature branch. (MAIN->FEATURE-BRANCH->FEATURE_TASK).  Then we have a “releases” branch which contains the latest release. We will merge the main (development branch) with the releases branch at the end of each sprint. Finally, if we have to change something in the releases we will have another branch called hotfixes which we will use to merge with the release branch. 
 
-#### 2.4 - The branching model supports a hotfix scenario (on released software).
-The branching model allows us to create a hotfix scenario since every sprint we create a new branch called release branch, in which we release the project for that sprint, this allows us, if there are any problems, to create an hotfix branch out of that one to fix a small bug or issue with the project.
-
-#### 3.1 - Other branching models/workflows are useful as well but did not fit the teams way of working (elaborate on the difference).
-While discussing our team's approach to releases, we were indecisive between creating a release branch for every sprint or using 'main' as our release branch. However, we decided to go with the workflow where 'main' serves as our release branch. Although it might seem more logical to use 'main' as a release branch, it could lead to complications because 'main' would only be updated at the end of each sprint. This could be problematic if developers create branches from 'main' assuming it reflects the most updated and developed code.
-
 ## Learning outcome 3
 
 ### Design a deployment pipeline that runs a[n existing open source] software application and generates an automatic build. 
@@ -45,6 +39,14 @@ Explain how the pipeline works.
 
 #### 2.3 - The operation of the pipeline is made, clear by means of a UML sequence diagram.
 <img width="1048" alt="Screenshot 2024-12-05 at 14 31 11 1" src="https://github.com/user-attachments/assets/d5e148a6-494d-4b5f-a2bd-4533202e9416" />
+
+#### 3.1 - Environmental parameters are managed separately.
+
+![3 1 env](https://github.com/user-attachments/assets/ac635aa2-475b-4629-b0cc-55f921f6f9c0)
+![3 1 env being in git ignore](https://github.com/user-attachments/assets/0b875a73-4d92-4429-b408-6d14ad556269)
+![3 1 env being used](https://github.com/user-attachments/assets/15209db4-274b-40c4-8edd-fa96bf8e50d5)
+
+In this project, we ensured that environmental parameters were managed separately from the application code to enhance security and maintainability. Sensitive information, such as the JWT_SECRET, was stored in a .env file, as seen in the image above, where the secret is securely defined using a randomly generated value. This file was excluded from version control by adding it to the .gitignore file, ensuring that it would not be exposed in the repository, as shown in the image above. To access these parameters dynamically, we used the dotenv package, allowing the application to load the secret during runtime without hardcoding it into the codebase. The application securely references the JWT_SECRET using process.env.JWT_SECRET, as seen in the image above, when generating JSON Web Tokens. By following these practices, the project adheres to best practices for managing environmental parameters, ensuring flexibility, scalability, and security across development and deployment environments.
 
 ## Learning outcome 4
 
