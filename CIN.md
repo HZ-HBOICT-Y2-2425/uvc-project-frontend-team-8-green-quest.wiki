@@ -292,10 +292,23 @@ This hotfix demonstrated the importance of efficient version control and highlig
 
 
 #### 2.7 - Project documentation is updated for every release (to support onboarding a new developer/tester)
+For every release, we create a sprint report that summarizes all the work completed during the sprint. 
 
+1. Completed Features and User Stories:
+* Highlights the new functionalities and user stories that were implemented during the sprint.
+* Links specific changes to their associated tasks or stories for traceability.
+2. Bug Fixes and Improvements:
+* Lists resolved issues and enhancements introduced in the release.
+3. Technical Details:
+*Includes any relevant technical adjustments, such as database updates, API changes, or refactored code.
+4. Release Version:
+* Tags the release (e.g., v3.0.0) to ensure proper versioning and reference.
 ![image](https://github.com/user-attachments/assets/ac5f5cb6-f734-4f55-a384-2d154daabeb5)
 
-We have a sprint report for every release. This document summarize everything we did for a new release.
+This sprint report is included with every release to ensure the team has a clear understanding of what has been achieved and how it impacts the project. It serves as a key piece of project documentation, aligning with best practices in release management.
+
+
+
 
 #### 2.8 - The new software is tested with the end user (acceptance test).
 
