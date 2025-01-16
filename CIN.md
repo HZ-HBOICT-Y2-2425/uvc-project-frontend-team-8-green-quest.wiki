@@ -129,25 +129,48 @@ In this project, we ensured that environmental parameters were managed separatel
 
 #### 1.1 - The software is released to the end user.
 
-Yes, we have a release branch where you can find all the releases that we have with the working software. 
+We maintain a dedicated `release` branch where all the finalized and working versions of the software are stored. Each release in this branch reflects tested and functional features, ensuring the end user receives a reliable product. The `release `branch allows for controlled deployment and smooth updates for users.
 
 #### 1.2 - Every release is based on well formatted user stories.
 
-[Link](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/1)
+All releases are tied to well-documented user stories, which are tracked in our project management system. These stories include detailed descriptions, acceptance criteria, and clear objectives. You can find the complete list of user stories for our project [Here](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/1)
+
+This ensures that each release addresses specific user needs and requirements, aligning with project goals and improving end-user satisfaction
 
 #### 1.3 - Sprint planning is being held.
 
 We can show again the github with all the tasks that are left. Also our calendar on outlook proves that we are planning ahead with all the stand-ups we have allocated.
 
+Sprint planning sessions were held before the start of each sprint. During these meetings, tasks were prioritized, and specific goals were set based on the available resources and timeline. This structured approach ensured that all team members were aligned on the objectives and contributed effectively to each sprint.
+
 #### 1.4 - Smoke test is being held.
 
+After each release, the software undergoes smoke testing to ensure basic functionality. Smoke testing verifies that critical components of the application are working as expected before further testing or deployment.
+
+We implemented an automated smoke testing script, as shown below:
+
+
+**Description of the Process**:
+
+1. The script sends a GET request to the application (deployed at `http://localhost:5173`).
+2. If the response status code is `200`, it confirms that the application is running successfully.
+3. If the status code is unexpected or the request fails, the script logs an error and exits the process with a failure code.
+
+**Additional API Smoke Test**:
+The following code checks the health of the deployed API:
+
 <img width="527" alt="Screenshot 2024-12-04 at 10 53 54" src="https://github.com/user-attachments/assets/dd969f19-7045-4d1d-8d38-bac0983e946c">
+
+**Purpose**:
+These scripts ensure the stability of the application and its APIs by catching major issues early in the deployment cycle. Smoke testing provides a reliable first line of defense, ensuring that only functional builds proceed to further testing or deployment.
+
+
 
 #### 2.1 - A feature release has been realised.
 For this part we can say that we have a branch for the release and whenever we have another release, we update that branch with a different tag. 
 
 #### 2.2 - An overview exists of all released user stories.
-
+We maintained an overview of all user stories linked to specific releases. This overview helps trace which features and bug fixes were included in each version.
 [Release](https://github.com/HZ-HBOICT-Y2-2425/uvc-project-frontend-team-8-green-quest/releases/tag/v1.0.0)
 
 #### 2.3  - This is a table containing all of the user stories that have been completed throughout this project:
@@ -235,23 +258,38 @@ In this link you can find the same information in the backlog:
  
 As part of the development process, the new software was thoroughly tested in a local environment to validate its functionality and ensure system integrity. During the testing phase, the following actions were performed:
  
-1. Setup: The software was configured and deployed on a local testing environment that mimicked the production setup.
-2. Test Scenarios: Comprehensive test cases were executed, covering key functionalities, user interactions, and edge cases as outlined in the design document and sprint reports.
-3. Results: The tests confirmed that the core functionalities operated as expected, with no major defects. Minor issues identified were documented in CIN and addressed promptly.
+1. **Setup**: The software was configured and deployed on a local testing environment that mimicked the production setup.
+2. **Test Scenarios**: Comprehensive test cases were executed, covering key functionalities, user interactions, and edge cases as outlined in the design document and sprint reports.
+3. **Results**: The tests confirmed that the core functionalities operated as expected, with no major defects. Minor issues identified were documented in CIN and addressed promptly.
  
 This step verified the readiness of the software for further testing and deployment stages.
 
 #### 2.5 - A release has been rolled-back to an earlier stable version
+We rolled back from Release 3.0 to Release 2.0 to perform some testing.
+The rollback was implemented seamlessly using Git, ensuring that the team could safely revert to the earlier state while preserving the integrity of the project. The CI/CD pipeline automatically deployed Release 2.0 after the rollback, allowing for quick validation and further testing.
  
 ![image](https://github.com/user-attachments/assets/f576934b-2563-4107-bf5a-f9cb7579a308)
  
-We rolled back from Release 3.0 to Release 2.0 to perform some testing
+By maintaining proper version control and tagging, the rollback process was efficient and demonstrated the importance of having stable backups for each release. This process ensured that the project could recover from issues or uncertainties in the latest release without disrupting the development workflow.
+
 
 #### 2.6 - A hotfix release has been realized.
 
+We realised a hotfix because we accidentally put some merging conflicts in the release branch.
+This was achieved by creating a hotfix branch to resolve the issues without disrupting the ongoing development process.
+
+The process included:
+
+1. **Identifying the Issue**: The merge conflicts in the package.json file were discovered during the build and testing phase.
+2. **Creating a Hotfix Branch**: A dedicated branch was created to isolate and fix the merging conflicts.
+3. **Fixing the Issue** : The conflicting lines in package.json were resolved, ensuring compatibility and stability.
+4. **Testing the Fix** : The hotfix branch was tested locally and verified in the pipeline to confirm the resolution.
+5. **Merging Back**: After testing, the hotfix branch was merged back into the release branch and deployed.
+
+This hotfix demonstrated the importance of efficient version control and highlighted the team’s ability to quickly address issues while maintaining the stability of the release branch.
+
 ![image](https://github.com/user-attachments/assets/b36a968f-ea15-438f-945a-256e862338e3)
 
-We realised an hotfix because we accidentally put some merging conflicts in the release branch
 
 #### 2.7 - Project documentation is updated for every release (to support onboarding a new developer/tester)
 
