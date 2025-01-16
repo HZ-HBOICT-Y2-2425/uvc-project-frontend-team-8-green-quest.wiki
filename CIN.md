@@ -34,7 +34,7 @@ While discussing our team's approach to releases, we were indecisive between cre
 #### 1.1 - A suitable development pipeline is chosen for the application.
 <img width="1299" alt="Screenshot 2024-12-04 at 10 24 28" src="https://github.com/user-attachments/assets/32983ffe-0267-4ff8-ae43-4ff1e9714e48">
 
-#### 1.2 - A suitable development pipeline is chosen for the application.
+#### 1.2 - The build process is automatically triggered on push
 <img width="584" alt="Screenshot 2024-12-04 at 10 25 57" src="https://github.com/user-attachments/assets/d704c2ec-b938-4b13-8b28-858525a0185c">
 
 #### 2.1 - Developers are informed when a build fail.
@@ -166,57 +166,4 @@ In this link you can find the same information in the backlog:
 
 As part of the development process, the new software was thoroughly tested in a local environment to validate its functionality and ensure system integrity. During the testing phase, the following actions were performed:
 
-1. Setup: The software was configured and deployed on a local testing environment that mimicked the production setup.
-2. Test Scenarios: Comprehensive test cases were executed, covering key functionalities, user interactions, and edge cases as outlined in the design document and sprint reports.
-3. Results: The tests confirmed that the core functionalities operated as expected, with no major defects. Minor issues identified were documented in CIN and addressed promptly.
-
-This step verified the readiness of the software for further testing and deployment stages.
-
-#### 2.5 - A release has been rolled-back to an earlier stable version
-
-![image](https://github.com/user-attachments/assets/f576934b-2563-4107-bf5a-f9cb7579a308)
-
-We rolled back from Release 3.0 to Release 2.0 to perform some testing
-
-#### 2.6 - A hotfix release has been realized.
-
-![image](https://github.com/user-attachments/assets/b36a968f-ea15-438f-945a-256e862338e3)
-
-We realised an hotfix because we accidentally put some merging conflicts in the release branch
-
-#### 2.7 - Project documentation is updated for every release (to support onboarding a new developer/tester)
-
-![image](https://github.com/user-attachments/assets/90be9ca7-eef8-48d8-9171-0ccca6c88479)
-
-We have a sprint report for every release. This document summarize everything we did for a new release.
-
-#### 2.8 - The new software is tested with the end user (acceptance test).
-
-![image](https://github.com/user-attachments/assets/d8978cad-a148-4a26-9d83-b6d08e890cd8)
-
-In our sprint report we always include our test with users. This test is always done on the second Wednesday of the sprint with 3 end users.
-
-#### 3.1 - A (release schedule) planning is made for the long run, co-ordinated with the end user and developers.
-
-Every friday during the second week of each sprint we had a specific meeting in which we would create our release branch and release our current version of the project.
-In the image below we can see an example of that for release 3.0.0 that happened during sprint 3.
-![Release schedule](https://github.com/user-attachments/assets/cfae53fd-21bb-4d9f-935d-81942c257481)
-
-## Learning outcome 5
-
-### Guarantee software quality by enabling quality tools and executing unit tests.
-
-#### 1.1 - Unit tests are executed locally inside the IDE.
-
-As of now only backend unit tests are working. 
-
-#### 2.1 - Unit tests are automatically executed inside the development pipeline.
-Yes, we have them in the pipeline. 
-
-#### 2.2 - A linter is added to the pipeline and adjusted .
-Yes, this is also added to the pipeline. 
-
- 
-
-
- 
+1. Setup: Th
