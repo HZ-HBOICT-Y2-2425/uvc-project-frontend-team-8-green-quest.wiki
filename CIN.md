@@ -41,7 +41,23 @@ While discussing our team's approach to releases, we were indecisive between cre
 <img width="394" alt="Screenshot 2024-12-04 at 10 27 36" src="https://github.com/user-attachments/assets/c8439fd6-66b8-4b00-87f7-4bc23f9b6ea5">
 
 #### 2.2 - The development pipeline produces working software .
-Explain how the pipeline works.
+![image](https://github.com/user-attachments/assets/cfd3d5b8-d420-4f9b-bc54-266f98825b5c)
+![image](https://github.com/user-attachments/assets/fb1c96b4-9ec5-49a9-ab68-71113b18875d)
+![image](https://github.com/user-attachments/assets/f1ee2835-801e-441c-8f35-643fbf44b197)
+
+1. Trigger: When the code is pushed to the branch 'release', the rest of the pipeline gets executed
+2. Jobs: The tests are build and run on an Ubuntu Linux virtual environment
+3. Steps:
+* Step 1: Checkout code
+* Step 2: Set up Node.js environment
+* Step 3: Install dependencies
+* Step 4: Run Linter
+* Step 5: Set up Docker
+* Step 6: Install Docker Compose
+* Step 7: Build Docker Compose services
+* Step 8: Start services for testing
+* Step 9: Run tests
+* Step 10: Tear down services
 
 #### 2.3 - The operation of the pipeline is made, clear by means of a UML sequence diagram.
 <img width="1048" alt="Screenshot 2024-12-05 at 14 31 11 1" src="https://github.com/user-attachments/assets/d5e148a6-494d-4b5f-a2bd-4533202e9416" />
