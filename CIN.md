@@ -164,6 +164,25 @@ In this link you can find the same information in the backlog:
 
 #### 2.4 - The new software is tested locally.
 
-As part of the development process, the new software was thoroughly tested in a local environment to validate its functionality and ensure system integrity. During the testing phase, the following actions were performed:
+Yes, everything we do is being tested locally.
 
-1. Setup: Th
+#### 3.1 - A (release schedule) planning is made for the long run, co-ordinated with the end user and developers.
+
+Every friday during the second week of each sprint we had a specific meeting in which we would create our release branch and release our current version of the project.
+In the image below we can see an example of that for release 3.0.0 that happened during sprint 3.
+![Release schedule](https://github.com/user-attachments/assets/cfae53fd-21bb-4d9f-935d-81942c257481)
+
+
+## Learning outcome 5
+
+### Guarantee software quality by enabling quality tools and executing unit tests.
+
+#### 1.1 - Unit tests are executed locally inside the IDE.
+
+As of now only backend unit tests are working. 
+
+#### 2.1 - Unit tests are automatically executed inside the development pipeline.
+Yes, we have them in the pipeline. 
+
+#### 2.2 - A linter is added to the pipeline and adjusted .
+Yes, this is also added to the pipeline. 
