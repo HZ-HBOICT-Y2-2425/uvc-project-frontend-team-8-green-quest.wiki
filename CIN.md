@@ -5,9 +5,22 @@
 ###  Achieve manageability of your software project releases by choosing a branching model and corresponding workflow. 
 
 #### 1.1 - Pull-requests are used to add new software to the main repository
-<img width="1516" alt="Screenshot 2024-12-04 at 10 14 08" src="https://github.com/user-attachments/assets/f334a0c9-f6b7-482c-9aa3-4112034c95b3">
+We used pull-requests (PRs) to integrate new software into the main repository. To ensure clarity and organization:
+* PR names were clear and descriptive, making it easy to identify the purpose of each PR (e.g., `Fixed the path for images ` or `Challenge and shop API`).
+* Every PR was reviewed by team members to ensure code quality and collaboration.
+* PRs were only merged after receiving approval and completing all required reviews.
 
+<img width="1516" alt="Screenshot 2024-12-04 at 10 14 08" src="https://github.com/user-attachments/assets/f334a0c9-f6b7-482c-9aa3-4112034c95b3">
 #### 2.1 - A branching model exists that supports collaboration between team members.
+We used a branching model that allowed us to collaborate effectively as a team.
+1. **Task-Specific Branches**: 
+We created branches for specific tasks or features, such as `fix_databases` and `fixToShop`, so team members could work independently without impacting the main branch.
+2. **Collaborative Sub-Branches**:
+For larger features, we created sub-branches for individual tasks under the main branch
+3. **Pull Requests and Reviews**:
+We submitted pull requests for each branch, assigning team members to review and approve them before merging. This ensured code quality and allowed for collaborative feedback.
+4. **Conflict Management**:
+We regularly pulled updates from the main branch into feature branches to resolve conflicts early and ensure smooth merging.
 <img width="1594" alt="Screenshot 2024-12-04 at 10 16 04" src="https://github.com/user-attachments/assets/9745f9b9-d01e-4ab2-9de2-fddaf69cdaf3">
 
 #### 2.2 - The branching model supports multiple feature development.
@@ -19,7 +32,12 @@
 ![image](https://github.com/user-attachments/assets/c505e662-2d4a-462c-ab24-05c090dc4b5c)
 
 #### 2.3 - The branching model supports multiple releases.
-Our main branch is the branch where we develop our application. We use separate branches and we push them to the main branch to develop features. If multiple team members are collaborating on the same feature, each handling different tasks, they create a branch from main and they create their own branch from the feature branch. (MAIN->FEATURE-BRANCH->FEATURE_TASK).  Then we have a “releases” branch which contains the latest release. We will merge the main (development branch) with the releases branch at the end of each sprint. Finally, if we have to change something in the releases we will have another branch called hotfixes which we will use to merge with the release branch. 
+We manage releases with a structured branching model:
+* **Main Branch**: This is where we develop and integrate all features.
+* **Feature Branches**: For each feature, we create separate branches from the main branch. If multiple team members collaborate, they create sub-branches (e.g., `MAIN` -> `FEATURE-BRANCH` -> `FEATURE_TASK)`.
+* **Releases Branch**: At the end of each sprint, we merge the main branch into the releases branch, which holds the latest stable version of the software.
+* **Hotfix Branches**: When fixes are needed for a release, we create a hotfix branch. Once the issue is resolved and tested, the hotfix is merged into the releases branch.
+This approach ensures the latest stable release is always available while supporting feature development and quick fixes.
 
 #### 2.4 - The branching model supports a hotfix scenario (on released software).
 The branching model allows us to create a hotfix scenario since every sprint we create a new branch called release branch, in which we release the project for that sprint, this allows us, if there are any problems, to create an hotfix branch out of that one to fix a small bug or issue with the project.
