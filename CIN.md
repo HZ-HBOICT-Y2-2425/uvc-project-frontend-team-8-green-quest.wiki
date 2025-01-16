@@ -42,7 +42,7 @@ We manage releases with a structured branching model:
 This approach ensures the latest stable release is always available while supporting feature development and quick fixes.
 
 #### 2.4 - The branching model supports a hotfix scenario (on released software).
-The branching model allows us to create a hotfix scenario since every sprint we create a new branch called release branch, in which we release the project for that sprint, this allows us, if there are any problems, to create an hotfix branch out of that one to fix a small bug or issue with the project.
+The branching model allows us to create a hotfix scenario since every sprint we create a new branch called `release` branch, in which we release the project for that sprint, this allows us, if there are any problems, to create an `hotfix` branch out of that one to fix a small bug or issue with the project.
 
 #### 3.1 - Other branching models/workflows are useful as well but did not fit the teams way of working (elaborate on the difference).
 While discussing our team's approach to releases, we were indecisive between creating a release branch for every sprint or using 'main' as our release branch. However, we decided to go with the workflow where 'release' serves as our release branch. Although it might seem more logical to use 'main' as a release branch, it could lead to complications because 'main' would only be updated at the end of each sprint. This could be problematic if developers create branches from 'main' assuming it reflects the most updated and developed code.
@@ -51,13 +51,30 @@ While discussing our team's approach to releases, we were indecisive between cre
 
 ### Design a deployment pipeline that runs a[n existing open source] software application and generates an automatic build. 
 
-#### 1.1 - A suitable development pipeline is chosen for the application.
+#### 1.1 - A suitable development pipeline is chosen for the application.'
+We chose GitHub Actions because it provides seamless integration with Git repositories, supports automation for CI/CD processes, and includes built-in support for `Node.js` applications.
+This pipeline ensures an automatic build is triggered for every push, helping maintain consistent code quality and functionality.
+
 <img width="1299" alt="Screenshot 2024-12-04 at 10 24 28" src="https://github.com/user-attachments/assets/32983ffe-0267-4ff8-ae43-4ff1e9714e48">
 
-#### 1.2 - The build process is automatically triggered on push
+
+
+#### 1.2 - A suitable development pipeline is chosen for the application.
+Our pipeline is configured to trigger an automatic build on every push to the repository. For example, a push to the release branch initiates the following steps:
+
+1. **Checkout Code**: The pipeline pulls the latest code from the repository.
+Set up Environment: It sets up a Node.js environment (version 16).
+Install Dependencies: All required packages are installed using npm install.
+2. **Run Linter**: Code quality is checked using a linter.
+3. **Build Application**: The application is built using npm run build.
+4. **Run Tests**: Tests are executed using npm test.
+This automation ensures consistency and reliability in the build process, while also providing immediate feedback on any issues.
+
 <img width="584" alt="Screenshot 2024-12-04 at 10 25 57" src="https://github.com/user-attachments/assets/d704c2ec-b938-4b13-8b28-858525a0185c">
 
 #### 2.1 - Developers are informed when a build fail.
+Our pipeline is configured to notify developers immediately when a build fails. In this example, the pipeline logs the error ("Build failed!") and displays it in the GitHub Actions interface. This provides developers with instant feedback to identify and address issues efficiently
+
 <img width="394" alt="Screenshot 2024-12-04 at 10 27 36" src="https://github.com/user-attachments/assets/c8439fd6-66b8-4b00-87f7-4bc23f9b6ea5">
 
 #### 2.2 - The development pipeline produces working software .
