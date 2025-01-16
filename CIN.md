@@ -163,20 +163,38 @@ In this link you can find the same information in the backlog:
 [Link](https://github.com/orgs/HZ-HBOICT-Y2-2425/projects/1)
 
 #### 2.4 - The new software is tested locally.
-
-Yes, everything we do is being tested locally.
+ 
+As part of the development process, the new software was thoroughly tested in a local environment to validate its functionality and ensure system integrity. During the testing phase, the following actions were performed:
+ 
+1. Setup: The software was configured and deployed on a local testing environment that mimicked the production setup.
+2. Test Scenarios: Comprehensive test cases were executed, covering key functionalities, user interactions, and edge cases as outlined in the design document and sprint reports.
+3. Results: The tests confirmed that the core functionalities operated as expected, with no major defects. Minor issues identified were documented in CIN and addressed promptly.
+ 
+This step verified the readiness of the software for further testing and deployment stages.
 
 #### 2.5 - A release has been rolled-back to an earlier stable version
  
 ![image](https://github.com/user-attachments/assets/f576934b-2563-4107-bf5a-f9cb7579a308)
  
 We rolled back from Release 3.0 to Release 2.0 to perform some testing
- 
+
 #### 2.6 - A hotfix release has been realized.
- 
+
 ![image](https://github.com/user-attachments/assets/b36a968f-ea15-438f-945a-256e862338e3)
 
+We realised an hotfix because we accidentally put some merging conflicts in the release branch
 
+#### 2.7 - Project documentation is updated for every release (to support onboarding a new developer/tester)
+
+![image](https://github.com/user-attachments/assets/90be9ca7-eef8-48d8-9171-0ccca6c88479)
+
+We have a sprint report for every release. This document summarize everything we did for a new release.
+
+#### 2.8 - The new software is tested with the end user (acceptance test).
+
+![image](https://github.com/user-attachments/assets/d8978cad-a148-4a26-9d83-b6d08e890cd8)
+
+In our sprint report we always include our test with users. This test is always done on the second Wednesday of the sprint with 3 end users.
 
 #### 3.1 - A (release schedule) planning is made for the long run, co-ordinated with the end user and developers.
 
