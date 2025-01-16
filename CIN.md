@@ -78,23 +78,24 @@ Our pipeline is configured to notify developers immediately when a build fails. 
 <img width="394" alt="Screenshot 2024-12-04 at 10 27 36" src="https://github.com/user-attachments/assets/c8439fd6-66b8-4b00-87f7-4bc23f9b6ea5">
 
 #### 2.2 - The development pipeline produces working software .
+The pipeline ensures that every code push produces working software through the following steps:
+1. **Trigger**: When the code is pushed to the `release` branch, the pipeline is automatically executed.
+Jobs: The tests are built and run on an Ubuntu Linux virtual environment.
+3. **Steps**:
+* **Step 1**: Checkout code.
+* **Step 2**: Set up Node.js environment.
+* **Step 3**: Install dependencies.
+* **Step 4**: Run Linter to enforce code quality.
+* **Step 5**: Set up Docker for containerization.
+* **Step 6**: Install Docker Compose for multi-container orchestration.
+* **Step 7**: Build Docker Compose services.
+* **Step 8**: Start services for testing.
+* **Step 9**: Run tests to ensure functionality.
+* **Step 10**: Tear down services after testing.
 ![image](https://github.com/user-attachments/assets/cfd3d5b8-d420-4f9b-bc54-266f98825b5c)
 ![image](https://github.com/user-attachments/assets/fb1c96b4-9ec5-49a9-ab68-71113b18875d)
 ![image](https://github.com/user-attachments/assets/f1ee2835-801e-441c-8f35-643fbf44b197)
-
-1. Trigger: When the code is pushed to the branch 'release', the rest of the pipeline gets executed
-2. Jobs: The tests are build and run on an Ubuntu Linux virtual environment
-3. Steps:
-* Step 1: Checkout code
-* Step 2: Set up Node.js environment
-* Step 3: Install dependencies
-* Step 4: Run Linter
-* Step 5: Set up Docker
-* Step 6: Install Docker Compose
-* Step 7: Build Docker Compose services
-* Step 8: Start services for testing
-* Step 9: Run tests
-* Step 10: Tear down services
+This process ensures that every code push results in a functional and reliable build that passes all required quality checks.
 
 #### 2.3 - The operation of the pipeline is made, clear by means of a UML sequence diagram.
 The UML sequence diagram illustrates the key steps in our CI/CD pipeline:
@@ -114,12 +115,13 @@ The diagram highlights how failures are reported back to developers at each stag
 We use Docker to deploy our code. All the code is packaged and tested during the pipeline. All the required dependencies are added. You can see this from the photo of the pipeline added in the section 2.2
 
 #### 3.1 - Environmental parameters are managed separately.
+In this project, we ensured that environmental parameters were managed separately from the application code to enhance security and maintainability. Sensitive information, such as the `JWT_SECRET`, was stored in a `.env` file, as seen in the image above, where the secret is securely defined using a randomly generated value. This file was excluded from version control by adding it to the `.gitignore` file, ensuring that it would not be exposed in the repository, as shown in the image above. To access these parameters dynamically, we used the `dotenv` package, allowing the application to load the secret during runtime without hardcoding it into the codebase. The application securely references the `JWT_SECRET` using process.env.JWT_SECRET, as seen in the image above, when generating JSON Web Tokens. By following these practices, the project adheres to best practices for managing environmental parameters, ensuring flexibility, scalability, and security across development and deployment environments. 
 
 ![3 1 env](https://github.com/user-attachments/assets/ac635aa2-475b-4629-b0cc-55f921f6f9c0)
 ![3 1 env being in git ignore](https://github.com/user-attachments/assets/0b875a73-4d92-4429-b408-6d14ad556269)
 ![3 1 env being used](https://github.com/user-attachments/assets/15209db4-274b-40c4-8edd-fa96bf8e50d5)
 
-In this project, we ensured that environmental parameters were managed separately from the application code to enhance security and maintainability. Sensitive information, such as the JWT_SECRET, was stored in a .env file, as seen in the image above, where the secret is securely defined using a randomly generated value. This file was excluded from version control by adding it to the .gitignore file, ensuring that it would not be exposed in the repository, as shown in the image above. To access these parameters dynamically, we used the dotenv package, allowing the application to load the secret during runtime without hardcoding it into the codebase. The application securely references the JWT_SECRET using process.env.JWT_SECRET, as seen in the image above, when generating JSON Web Tokens. By following these practices, the project adheres to best practices for managing environmental parameters, ensuring flexibility, scalability, and security across development and deployment environments.
+
 
 ## Learning outcome 4
 
