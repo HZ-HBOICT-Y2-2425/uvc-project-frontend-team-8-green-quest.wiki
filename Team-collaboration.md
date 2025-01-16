@@ -77,9 +77,11 @@
 | Error pages                                             | Polly                       | 2 hours             | 3.5 hours       | Done         |
 | Fix prototype                                           | Polly                       | 1 hour              | 0.5 hours       | Done         |
 | Fix disappearing coins and co2 when refreshed           | Andrea                      | 2 hours             | 3 hours         | Done         |
+| Updated Wikki                                 | Rayan                       | 1 hour              | 3 hours         | Done         |
 | Sprint report 3                                         | Simeon                      | 2 hours             | 4 hours         | Done         |
 | Include feedback for previous reports                   | Polly                       | 2 hours             | 6 hours         | Done         |
 | Make the challenges appear 3 times per day and not on every refresh | Andrea                      | 1 hour              | 5 hours         | Done         |
+
 
 ## Retro
 ### Sprint 1
