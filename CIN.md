@@ -11,6 +11,7 @@ We used pull-requests (PRs) to integrate new software into the main repository. 
 * PRs were only merged after receiving approval and completing all required reviews.
 
 <img width="1516" alt="Screenshot 2024-12-04 at 10 14 08" src="https://github.com/user-attachments/assets/f334a0c9-f6b7-482c-9aa3-4112034c95b3">
+
 #### 2.1 - A branching model exists that supports collaboration between team members.
 We used a branching model that allowed us to collaborate effectively as a team.
 1. **Task-Specific Branches**: 
@@ -21,6 +22,7 @@ For larger features, we created sub-branches for individual tasks under the main
 We submitted pull requests for each branch, assigning team members to review and approve them before merging. This ensured code quality and allowed for collaborative feedback.
 4. **Conflict Management**:
 We regularly pulled updates from the main branch into feature branches to resolve conflicts early and ensure smooth merging.
+
 <img width="1594" alt="Screenshot 2024-12-04 at 10 16 04" src="https://github.com/user-attachments/assets/9745f9b9-d01e-4ab2-9de2-fddaf69cdaf3">
 
 #### 2.2 - The branching model supports multiple feature development.
