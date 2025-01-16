@@ -21,6 +21,12 @@
 #### 2.3 - The branching model supports multiple releases.
 Our main branch is the branch where we develop our application. We use separate branches and we push them to the main branch to develop features. If multiple team members are collaborating on the same feature, each handling different tasks, they create a branch from main and they create their own branch from the feature branch. (MAIN->FEATURE-BRANCH->FEATURE_TASK).  Then we have a “releases” branch which contains the latest release. We will merge the main (development branch) with the releases branch at the end of each sprint. Finally, if we have to change something in the releases we will have another branch called hotfixes which we will use to merge with the release branch. 
 
+#### 2.4 - The branching model supports a hotfix scenario (on released software).
+The branching model allows us to create a hotfix scenario since every sprint we create a new branch called release branch, in which we release the project for that sprint, this allows us, if there are any problems, to create an hotfix branch out of that one to fix a small bug or issue with the project.
+
+#### 3.1 - Other branching models/workflows are useful as well but did not fit the teams way of working (elaborate on the difference).
+While discussing our team's approach to releases, we were indecisive between creating a release branch for every sprint or using 'main' as our release branch. However, we decided to go with the workflow where 'main' serves as our release branch. Although it might seem more logical to use 'main' as a release branch, it could lead to complications because 'main' would only be updated at the end of each sprint. This could be problematic if developers create branches from 'main' assuming it reflects the most updated and developed code.
+
 ## Learning outcome 3
 
 ### Design a deployment pipeline that runs a[n existing open source] software application and generates an automatic build. 
