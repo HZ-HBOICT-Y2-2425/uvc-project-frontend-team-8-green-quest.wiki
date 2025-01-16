@@ -166,6 +166,18 @@ In this link you can find the same information in the backlog:
 
 Yes, everything we do is being tested locally.
 
+#### 2.5 - A release has been rolled-back to an earlier stable version
+ 
+![image](https://github.com/user-attachments/assets/f576934b-2563-4107-bf5a-f9cb7579a308)
+ 
+We rolled back from Release 3.0 to Release 2.0 to perform some testing
+ 
+#### 2.6 - A hotfix release has been realized.
+ 
+![image](https://github.com/user-attachments/assets/b36a968f-ea15-438f-945a-256e862338e3)
+
+
+
 #### 3.1 - A (release schedule) planning is made for the long run, co-ordinated with the end user and developers.
 
 Every friday during the second week of each sprint we had a specific meeting in which we would create our release branch and release our current version of the project.
