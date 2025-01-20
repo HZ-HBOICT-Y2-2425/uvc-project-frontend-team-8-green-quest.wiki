@@ -345,3 +345,13 @@ The main.yml file shows the steps where the unit tests are triggered after the D
 ![2 2 1](https://github.com/user-attachments/assets/fe6c9972-b5a6-44c5-b8fe-8dbd5d7888d9)
 
 The pipeline includes a dedicated step to run a linter, as shown in the main.yml file. The step, named "Run Linter," executes the command npm run lint, ensuring that code quality is maintained by automatically checking for linting issues before any deployment. This integration of the linter into the pipeline not only guarantees consistent code formatting but also provides an automated way to catch potential coding errors early in the development process.
+
+#### 2.3 - An advanced static code analysis tool is run by CI pipeline .
+
+![image](https://github.com/user-attachments/assets/de8ab150-008f-43b7-81cb-023eca303180)
+
+![image](https://github.com/user-attachments/assets/ae219235-c62f-4a96-9004-7a94500c2787)
+
+![image](https://github.com/user-attachments/assets/93addfe0-d1aa-4832-a5f9-7a3343638e79)
+
+The pipeline includes dedicated steps to ensure code quality, focusing on code smells, cyclomatic complexity, and code coverage. We have enhanced this process by integrating a linter that identifies errors and warnings in the code while also providing detailed insights into cyclomatic complexity. Additionally, the integration of code coverage highlights the portions of the codebase tested, offering a clear view of test coverage just before deployment.
