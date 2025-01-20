@@ -59,7 +59,7 @@ This pipeline ensures an automatic build is triggered for every push, helping ma
 
 
 
-#### 1.2 - A suitable development pipeline is chosen for the application.
+#### 1.2 - The build process is automatically triggered on push
 Our pipeline is configured to trigger an automatic build on every push to the repository. For example, a push to the release branch initiates the following steps:
 
 1. **Checkout Code**: The pipeline pulls the latest code from the repository.
